@@ -51,6 +51,8 @@ SQL Analytics · Data Cleaning & Validation · Financial Analysis · Portfolio M
 
 ### 1. Executive Portfolio & Risk Performance
 ![Executive Portfolio & Risk Performance Dashboard](images/01_executive_portfolio_overview.png)
+![Executive Portfolio & Risk Performance Dashboard](images/02_executive_portfolio_overview.png)
+
 
 ### 2. Risk, Delinquency & Compliance
 ![Risk, Delinquency & Compliance Dashboard](images/02_risk_delinquency_compliance.png)
