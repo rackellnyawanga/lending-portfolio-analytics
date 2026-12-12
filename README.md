@@ -55,10 +55,10 @@ SQL Analytics · Data Cleaning & Validation · Financial Analysis · Portfolio M
 
 
 ### 2. Risk, Delinquency & Compliance
-![Risk, Delinquency & Compliance Dashboard](images/02_risk_delinquency_compliance.png)
+![Risk, Delinquency & Compliance Dashboard](images/03_risk_delinquency_compliance.png)
 
 ### 3. Product Performance & Origination Fee Analysis
-![Product Performance & Origination Fee Analysis](images/03_product_origination_fees.png)
+![Product Performance & Origination Fee Analysis](images/04_product_origination_fees.png)
 
 ### 4. Collection Efficiency & Cash Velocity
-![Collection Efficiency & Cash Velocity](images/04_collection_cash_velocity.png)
+![Collection Efficiency & Cash Velocity](images/05_collection_cash_velocity.png)
